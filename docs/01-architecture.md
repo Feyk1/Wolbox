@@ -21,12 +21,12 @@
 
 ```mermaid
 flowchart LR
-    Phone[Browser / Telegram] -->|HTTPS| Worker[User's Worker<br/>Cloudflare + DO]
+    Phone[Phone / browser] -->|HTTPS| Worker[Cloudflare Worker<br/>+ Durable Object]
+    Phone -->|Telegram app| Telegram[Telegram Bot API]
     Phone -->|LAN HTTP| Device[Wolbox ESP32]
     Worker -->|Outbound WSS| Device
-    Device -->|UDP broadcast 9| Target[Sleeping machine]
-    Device -->|HTTP| LAN[Local UI in LittleFS]
-    Device -->|Outbound HTTPS| Telegram[Telegram Bot API]
+    Device -->|Outbound HTTPS long poll| Telegram
+    Device -->|UDP 9 broadcast/unicast| Target[Sleeping machine]
 ```
 
 Rule: **the ESP32 never accepts incoming connections from the Internet.** Every

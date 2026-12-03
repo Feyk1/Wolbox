@@ -21,12 +21,12 @@ fixed IP and is configured without a button or a screen.
 
 ```mermaid
 flowchart LR
-    Phone[Mobile / browser] -->|HTTPS| Worker[User's Worker]
-    Phone -->|Telegram| Telegram[Bot API]
-    Worker -->|Outbound WSS| ESP32
-    Telegram -->|Outbound HTTPS| ESP32
-    ESP32 -->|UDP broadcast| PC[Sleeping machine]
-    ESP32 -->|LAN HTTP| UI[Local UI]
+    Phone[Phone / browser] -->|HTTPS| Worker[Cloudflare Worker<br/>+ Durable Object]
+    Phone -->|Telegram app| Telegram[Telegram Bot API]
+    Phone -->|LAN HTTP| Device[Wolbox ESP32]
+    Worker -->|Outbound WSS| Device
+    Device -->|Outbound HTTPS long poll| Telegram
+    Device -->|UDP 9 broadcast/unicast| Target[Sleeping machine]
 ```
 
 ## What it is not
