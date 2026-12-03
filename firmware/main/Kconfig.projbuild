@@ -1,0 +1,44 @@
+menu "Wolbox"
+
+    config WOLBOX_AP_WINDOW_MIN
+        int "Provisioning AP window (minutes)"
+        range 1 60
+        default 10
+        help
+            How long the provisioning AP stays open. B05 uses 30 for bench
+            testing; B06 restores the 10-minute production window.
+
+    config WOLBOX_CONFIG_SELFTEST
+        bool "Run config/auth/secret self-test at boot"
+        default n
+        help
+            Bring-up only. Sets a test API key and seals a test secret, then
+            logs PASS/FAIL. Disable after B04.
+
+    config WOLBOX_BOARD_PROBE
+        bool "Blink GPIO2 at boot for board bring-up"
+        default n
+        help
+            Bring-up only. Enable temporarily to confirm the LED profile.
+            Keep disabled for normal builds.
+
+    config WOLBOX_OTA
+        bool "Enable OTA service"
+        default n
+        help
+            Include the signed-manifest OTA service. Optional in F2.
+            Requires the 8 MB partition table for rollback.
+
+    config WOLBOX_TAILSCALE
+        bool "Enable Tailscale transport"
+        default n
+        help
+            Experimental spike (F4). Consumes RAM; not part of v1.
+
+    config WOLBOX_LED_TYPE
+        string "LED type (none, plain, ws2812)"
+        default "none"
+        help
+            Override the board profile. Set to none when the clone has no LED.
+
+endmenu

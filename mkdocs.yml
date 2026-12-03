@@ -1,0 +1,100 @@
+site_name: Wolbox
+site_url: https://feyk1.github.io/Wolbox/
+repo_url: https://github.com/Feyk1/Wolbox
+repo_name: Feyk1/Wolbox
+site_description: Always-on LAN bridge for Wake-on-LAN and Wake-on-WLAN.
+docs_dir: docs
+site_dir: site
+use_directory_urls: true
+strict: true
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - search.suggest
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+nav:
+  - Home: index.md
+  - Overview: 00-project-brief.md
+  - Guides:
+      - Index: guides/README.md
+      - Setup portal: guides/setup-portal.md
+      - Dashboard: guides/dashboard.md
+      - Telegram bot: guides/telegram-bot.md
+      - Cloudflare Worker: guides/worker.md
+      - Wake test: guides/wol-test.md
+  - Architecture: 01-architecture.md
+  - Decisions: 04-decisions.md
+  - Design:
+      - Index: design/README.md
+      - Hardware: design/hardware.md
+      - Configuration: design/config.md
+      - Provisioning: design/provisioning.md
+      - Protocol: design/protocol.md
+      - Recovery: design/recovery.md
+      - Security: design/security.md
+      - Transports: design/transports.md
+      - UI: design/ui.md
+      - WoL: design/wol.md
+  - ADRs:
+      - Index: adr/README.md
+      - ADR-001: adr/adr-001-esp-idf.md
+      - ADR-002: adr/adr-002-no-efuse.md
+      - ADR-003: adr/adr-003-http-lan-tls-edge.md
+      - ADR-004: adr/adr-004-channels.md
+      - ADR-005: adr/adr-005-core-platform.md
+      - ADR-006: adr/adr-006-auth.md
+      - ADR-008: adr/adr-008-config-transaction.md
+      - ADR-009: adr/adr-009-ui-stack.md
+      - ADR-010: adr/adr-010-worker.md
+      - Template: adr/000-template.md
+  - Runbooks:
+      - Index: runbooks/README.md
+      - Flash: runbooks/flash.md
+      - Recover AP: runbooks/recover-ap.md
+      - Rotate secrets: runbooks/rotate-secrets.md
+      - Deploy Worker: runbooks/deploy-worker.md
+      - Release: runbooks/release.md
+  - Development:
+      - Testing: testing.md
+      - Threat model: threat-model.md
+      - Glossary: glossary.md
+      - PDRs: project-decisions.md

@@ -1,0 +1,9 @@
+# Common defaults. The build script appends sdkconfig.defaults.4mb or .8mb.
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=4096
+CONFIG_HTTPD_MAX_URI_LEN=1024
+# B05 bench testing; B06 restores the 10-minute production window.
+CONFIG_WOLBOX_AP_WINDOW_MIN=30
