@@ -98,6 +98,8 @@ WoWLAN from S0ix is limited by the MT7921 NIC; that is a separate limitation.
 - `powercfg /devicequery wake_armed` shows the NIC.
 - If WoWLAN: "Wake on Magic Packet" in the advanced options and the AP does
   not evict sleeping clients.
+- Step by step, including `powercfg /a` and the S3/S4/S5 tests:
+  [Wake a Windows PC](../guides/windows-wol.md).
 
 ### Linux
 

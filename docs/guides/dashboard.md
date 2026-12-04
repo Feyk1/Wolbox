@@ -272,7 +272,7 @@ the WiFi credentials and the API key card.
 | No devices in the list | Add one by name and MAC, or run Scan while the target is awake. |
 | Scan finds nothing | Increase the timeout and confirm the client is on the same subnet. |
 | A channel shows `Retrying` | Check the token, the chat ID or the Worker URL and token. |
-| Wake reports success but the PC stays off | Check BIOS/UEFI WoL, ErP/EuP, the NIC driver and the chosen mode. The magic packet can be correct while the NIC is not configured to wake on it. Test the PC directly with [Wake test](wol-test.md). |
+| Wake reports success but the PC stays off | Check BIOS/UEFI WoL, ErP/EuP, the NIC driver and the chosen mode. The magic packet can be correct while the NIC is not configured to wake on it. Follow [Windows wake setup](windows-wol.md) or test the PC directly with [Wake test](wol-test.md). |
 | Wireshark shows the magic packet but the PC stays off | Enable **Wake on Magic Packet** and **Shutdown Wake-On-Lan** in the NIC advanced properties, disable EEE/Green Ethernet, check ErP/EuP, and try directed broadcast, unicast or UDP port 7. |
 | The Worker UI shows fewer fields | Signal, last wake, target and flash are not relayed; this is expected. |
 | `wolbox.local` does not open on Android | Android does not resolve `.local` in the browser. Use `http://<device-ip>/` or add a local DNS record on the router. |

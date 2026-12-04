@@ -111,7 +111,7 @@ Deployment and secrets are covered in `docs/guides/worker.md` and
 | [`docs/testing.md`](docs/testing.md) | What is tested, how and by whom |
 | [`docs/threat-model.md`](docs/threat-model.md) | Assets, actors and mitigations |
 | [Public documentation site](https://feyk1.github.io/Wolbox/) | The rendered public docs |
-| [`docs/guides/`](docs/guides/) | Setup portal, dashboard, wake test, Telegram and Worker |
+| [`docs/guides/`](docs/guides/) | Setup portal, dashboard, Windows setup, wake test, Telegram and Worker |
 | [`docs/design/`](docs/design/) | Hardware, provisioning, transports, WoL, UI, protocol |
 | [`docs/adr/`](docs/adr/) | Architecture decisions |
 | [`docs/runbooks/`](docs/runbooks/) | Flash, recover the AP, rotate secrets, deploy |

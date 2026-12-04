@@ -22,6 +22,7 @@ opening ports.
 - [Dashboard](guides/dashboard.md)
 - [Telegram bot](guides/telegram-bot.md)
 - [Cloudflare Worker](guides/worker.md)
+- [Windows wake setup](guides/windows-wol.md)
 - [Wake test](guides/wol-test.md)
 - [Architecture](01-architecture.md)
 - [Testing](testing.md)

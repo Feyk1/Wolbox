@@ -9,6 +9,7 @@ setup portal, continue with the dashboard, then configure the channels.
 | [Dashboard](dashboard.md) | Learn every screen and control, with screenshots. |
 | [Telegram bot](telegram-bot.md) | Wake machines from a Telegram chat. |
 | [Cloudflare Worker](worker.md) | Use the relay and the remote UI. |
+| [Windows wake setup](windows-wol.md) | Prepare a Windows PC: UEFI/BIOS, adapter and power states. |
 | [Wake test](wol-test.md) | Send a magic packet from a computer to isolate the PC/NIC. |
 
 Before the Telegram or Worker guide:

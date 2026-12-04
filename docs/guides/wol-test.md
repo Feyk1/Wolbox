@@ -135,6 +135,7 @@ MAC repetitions. It does not wake anything.
 ## Related
 
 - [Dashboard guide](dashboard.md)
+- [Windows wake setup](windows-wol.md)
 - [WoL design](../design/wol.md)
 - [Wake modes](dashboard.md#wake-modes)
 - [Recover the configuration AP](../runbooks/recover-ap.md)
