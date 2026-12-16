@@ -98,8 +98,8 @@ another host before blaming the firmware.
 
 v1 includes the Must and Should items above. At the time of writing, the
 firmware, the local UI, the Worker relay, Telegram and the real wake are
-implemented. The remaining work is a clean 7-day soak. Firmware updates are
-performed over USB.
+implemented. The stability soak was completed and reviewed. Firmware updates
+are performed over USB.
 
 v1 is complete when the wake demonstration works end to end, the soak is clean,
 the flash dump contains no plaintext tokens and the public documentation

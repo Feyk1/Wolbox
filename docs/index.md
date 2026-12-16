@@ -11,8 +11,8 @@ opening ports.
   provisioning, recovery, API, scanning, local UI, WoL, Telegram and Worker.
 - Worker deployed on Cloudflare.
 - Wake-on-LAN validated end-to-end from the LAN UI, Worker UI and Telegram in
-  Automatic mode; the test NIC ignored broadcast-only packets. The 7-day soak is
-  running as a release confidence gate.
+  Automatic mode; the test NIC ignored broadcast-only packets. The stability
+  soak was completed and reviewed: no heap leak and WiFi stable.
 - Firmware updates are done over USB.
 
 ## Getting started

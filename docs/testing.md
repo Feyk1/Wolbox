@@ -113,6 +113,7 @@
   60 s: free heap, RSSI, uptime, reconnections, last wake.
 - Duration: 7 days.
 - Criterion: no leaks, no unexpected reboots, reconnection in <60 s.
+- Status: completed and reviewed.
 
 ## 10. L7 — Security
 
@@ -162,8 +163,8 @@ CI (`.github/workflows/ci.yml`):
 - The board builds, boots, provisions over 2.4 GHz, recovers with 3 resets,
   serves the API and UI, scans, sends WoL, operates Telegram and completes the
   relay. Wake-on-LAN is validated end-to-end via LAN, Worker and Telegram in
-  Automatic mode; broadcast-only was not effective on the test NIC. A valid
-  7-day soak is pending.
+  Automatic mode; broadcast-only was not effective on the test NIC. The
+  stability soak was completed and reviewed.
 - Telegram and Cloudflare are configured; the tokens do not live in the repo.
 - Contract and HIL smoke tests are automated against the board; flashing and
   reset remain manual. The real wake was validated manually from the LAN UI,

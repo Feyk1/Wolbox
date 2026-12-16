@@ -14,8 +14,8 @@
   UI served by the device itself, builds per target and flash.
 - **Status:** 1.0.0; firmware, UI and Worker deployed. Wake-on-LAN is validated
   end-to-end from the LAN UI, Worker UI and Telegram in Automatic mode; the test
-  NIC ignored broadcast-only packets. The 7-day soak is running as a release
-  confidence gate.
+  NIC ignored broadcast-only packets. The stability soak was completed and
+  reviewed: no heap leak and WiFi stable.
 
 ## 2. Context diagram
 

@@ -9,8 +9,8 @@
 recovery, API, scanning, local UI, WoL, Telegram and a deployed Worker.
 Wake-on-LAN is validated end-to-end from the LAN UI, the Worker UI and Telegram
 in Automatic mode. The test NIC ignored broadcast-only packets, so keep a known
-IP for the unicast path. The 7-day soak is running as a release confidence gate.
-Firmware updates are done over USB.
+IP for the unicast path. The stability soak was completed and reviewed: no heap
+leak and WiFi stable. Firmware updates are done over USB.
 
 ## What it is
 
